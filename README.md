@@ -36,7 +36,9 @@ I compared models for a retention team that could contact just 10% of customers.
 
 ### [StoreWatch](https://github.com/Arniwar/store-watch) · Release monitoring & automation
 
-I built a web app to track releases on Google Play and the App Store. It checks stable apps every six hours. After a version change, it checks **every five minutes for an hour** to catch follow-up releases. The monitor records each alert alongside the new version to prevent duplicate notifications on the same device.
+As a mobile developer, I kept checking Google Play and the App Store to see when my releases went live. I built StoreWatch on my own initiative to let me know when a new version appeared while I worked on other tasks.
+
+I refined StoreWatch for my portfolio. This version checks stable apps every six hours, then **every five minutes for an hour** after a version change to catch follow-up releases. It also prevents duplicate alerts for the same version on each device.
 
 **TypeScript · Next.js · React · Prisma · SQLite · Web Push**<br>
 [View the dashboard](https://github.com/Arniwar/store-watch/blob/main/docs/panel.png) · [Explore the monitoring tests](https://github.com/Arniwar/store-watch/blob/main/tests/monitor.test.ts)
