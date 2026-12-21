@@ -33,3 +33,10 @@ I compared models for a retention team that could contact just 10% of customers.
 
 **R · pandas · scikit-learn · Streamlit**  
 [Explore customer segments](https://github.com/Arniwar/customer-churn-prediction/blob/main/notebooks/03_customer_segmentation.ipynb) · [Review the model comparison](https://github.com/Arniwar/customer-churn-prediction/blob/main/notebooks/04_churn_prediction.ipynb)
+
+### [StoreWatch](https://github.com/Arniwar/store-watch) · Release monitoring & automation
+
+I built a web app to track releases on Google Play and the App Store. It checks stable apps every six hours. After a version change, it checks **every five minutes for an hour** to catch follow-up releases. The monitor records each alert alongside the new version to prevent duplicate notifications on the same device.
+
+**TypeScript · Next.js · React · Prisma · SQLite · Web Push**<br>
+[View the dashboard](https://github.com/Arniwar/store-watch/blob/main/docs/panel.png) · [Explore the monitoring tests](https://github.com/Arniwar/store-watch/blob/main/tests/monitor.test.ts)
