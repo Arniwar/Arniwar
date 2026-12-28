@@ -6,6 +6,13 @@ I've spent two years building mobile apps with **Kotlin, Jetpack Compose and Kot
 
 ## Selected projects
 
+### [EnerSight 2.0](https://github.com/Arniwar/EnerSight) · Energy analytics & explainable AI
+
+I extended our team's final project to **40 buildings in Helsinki**. When I compared hourly readings with published daily totals, I found 1,057 cases where the hourly sum was twice the daily figure. I kept the raw readings but excluded those days from feature calculations. I also built a trilingual dashboard that uses SHAP to explain which factors influenced each hourly estimate.
+
+**Python · XGBoost · SHAP · FastAPI · React · Docker**<br>
+[View the dashboard](https://github.com/Arniwar/EnerSight/blob/main/docs/img/overview-en.png) · [Explore the project in English](https://github.com/Arniwar/EnerSight/blob/main/README.en.md) · [Read the data audit in Spanish](https://github.com/Arniwar/EnerSight/blob/main/docs/AUDITORIA_HELSINKI.md)
+
 ### [Football Analytics](https://github.com/Arniwar/football-analytics-ml) · Simulation & clustering
 
 I simulated **4,800 matches** to test whether my analysis could detect a decline in home advantage that I built into the data. The dashboard compares two ten-season windows and shows how consistently K-Means groups fictional clubs across repeated runs.
